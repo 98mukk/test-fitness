@@ -1,0 +1,91 @@
+{
+  "business_name": "Stillwater Counseling",
+  "niche": "therapy",
+  "tagline": "A safe space to heal, grow, and thrive.",
+  "colors": {
+    "primary": "#5b8a72",
+    "secondary": "#2c3e50",
+    "accent": "#d4a574"
+  },
+  "phone": "(555) 891-2345",
+  "address": "310 Elm Street, Suite 200, Portland, OR 97201",
+  "hours": "Mon-Fri 9am-7pm | Sat 10am-3pm",
+  "booking_link": "https://example.com/book/stillwater",
+  "socials": {
+    "facebook": "https://facebook.com/stillwatercounseling",
+    "instagram": "https://instagram.com/stillwatercounseling",
+    "linkedin": "https://linkedin.com/company/stillwatercounseling"
+  },
+  "services": [
+    {
+      "name": "Individual Therapy",
+      "description": "One-on-one sessions addressing anxiety, depression, trauma, and personal growth.",
+      "price": "$150/session"
+    },
+    {
+      "name": "Couples Counseling",
+      "description": "Strengthen your relationship through guided communication and conflict resolution.",
+      "price": "$180/session"
+    },
+    {
+      "name": "Group Therapy",
+      "description": "Supportive group sessions focused on shared experiences and mutual healing.",
+      "price": "$60/session"
+    },
+    {
+      "name": "Teen & Adolescent Therapy",
+      "description": "Age-appropriate therapy helping young people navigate challenges and build resilience.",
+      "price": "$140/session"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Emily R.",
+      "quote": "Dr. Chen helped me find clarity during the hardest time of my life. I'm so grateful.",
+      "rating": 5
+    },
+    {
+      "name": "James K.",
+      "quote": "Couples counseling here saved our marriage. The approach is compassionate and practical.",
+      "rating": 5
+    },
+    {
+      "name": "Linda M.",
+      "quote": "Finally a therapist who truly listens. I feel heard and supported every session.",
+      "rating": 5
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do you accept insurance?",
+      "answer": "We accept most major insurance plans including Blue Cross, Aetna, and United Healthcare. Contact us to verify your coverage."
+    },
+    {
+      "question": "How long is a typical session?",
+      "answer": "Individual sessions are 50 minutes. Couples sessions are 80 minutes. Group sessions run 90 minutes."
+    },
+    {
+      "question": "Do you offer virtual sessions?",
+      "answer": "Yes, we offer secure telehealth sessions for all service types so you can get support from home."
+    },
+    {
+      "question": "How do I know if therapy is right for me?",
+      "answer": "We offer a free 15-minute phone consultation to help you determine if our services are a good fit for your needs."
+    }
+  ],
+  "images": [
+    { "url": "/images/therapy-office.jpg", "alt": "Peaceful counseling office" },
+    { "url": "/images/therapy-waiting.jpg", "alt": "Comfortable waiting area" },
+    { "url": "/images/therapy-nature.jpg", "alt": "Garden view from office" }
+  ],
+  "modules": {
+    "hero": true,
+    "services": true,
+    "pricing": true,
+    "reviews": true,
+    "faq": true,
+    "gallery": false,
+    "contact": true,
+    "booking": true
+  }
+}

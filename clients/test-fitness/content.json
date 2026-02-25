@@ -1,0 +1,73 @@
+{
+  "business_name": "Elite Sports Co",
+  "niche": "gym",
+  "tagline": "Your trusted gym partner.",
+  "colors": {
+    "primary": "#e63946",
+    "secondary": "#1d3557",
+    "accent": "#f4a261"
+  },
+  "phone": "(555) 000-0000",
+  "address": "123 Main Street, Anytown, USA",
+  "hours": "Mon-Fri 9am-5pm",
+  "socials": {},
+  "services": [
+    {
+      "name": "Personal Training",
+      "description": "One-on-one sessions tailored to your fitness goals.",
+      "price": "$60/session"
+    },
+    {
+      "name": "Group Classes",
+      "description": "High-energy group workouts including HIIT, yoga, and more.",
+      "price": "$25/class"
+    },
+    {
+      "name": "Open Gym Access",
+      "description": "Full access to all equipment and facilities.",
+      "price": "$45/month"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Happy Customer",
+      "quote": "Elite Sports Co provides outstanding gym service. Highly recommended!",
+      "rating": 5
+    },
+    {
+      "name": "Loyal Client",
+      "quote": "We've been using Elite Sports Co for years. Always professional and reliable.",
+      "rating": 5
+    },
+    {
+      "name": "New Fan",
+      "quote": "Just discovered Elite Sports Co and I'm already impressed. Great experience!",
+      "rating": 4
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do I book an appointment?",
+      "answer": "Call us or use the booking link on our website to schedule a time that works for you."
+    },
+    {
+      "question": "What areas do you serve?",
+      "answer": "We serve the local area and surrounding communities. Contact us for specifics."
+    },
+    {
+      "question": "Do you offer free consultations?",
+      "answer": "Yes! Reach out to schedule a free initial consultation."
+    }
+  ],
+  "images": [],
+  "modules": {
+    "hero": true,
+    "services": true,
+    "pricing": true,
+    "reviews": true,
+    "faq": true,
+    "gallery": false,
+    "contact": true,
+    "booking": false
+  }
+}

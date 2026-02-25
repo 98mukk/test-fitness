@@ -1,0 +1,92 @@
+{
+  "business_name": "Iron Peak Fitness",
+  "niche": "gym",
+  "tagline": "Push Your Limits. Build Your Legacy.",
+  "colors": {
+    "primary": "#e63946",
+    "secondary": "#1d3557",
+    "accent": "#f4a261"
+  },
+  "phone": "(555) 234-5678",
+  "address": "742 Barbell Ave, Austin, TX 78701",
+  "hours": "Mon-Fri 5am-10pm | Sat-Sun 7am-8pm",
+  "booking_link": "https://example.com/book/iron-peak",
+  "socials": {
+    "facebook": "https://facebook.com/ironpeakfitness",
+    "instagram": "https://instagram.com/ironpeakfitness",
+    "youtube": "https://youtube.com/@ironpeakfitness"
+  },
+  "services": [
+    {
+      "name": "Personal Training",
+      "description": "One-on-one sessions with certified trainers tailored to your goals.",
+      "price": "$60/session"
+    },
+    {
+      "name": "Group Classes",
+      "description": "High-energy HIIT, spin, yoga, and bootcamp classes throughout the week.",
+      "price": "$25/class"
+    },
+    {
+      "name": "Nutrition Coaching",
+      "description": "Custom meal plans and ongoing support from our nutrition team.",
+      "price": "$120/month"
+    },
+    {
+      "name": "Open Gym Access",
+      "description": "Full access to weights, cardio machines, and functional training zones.",
+      "price": "$45/month"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Marcus J.",
+      "quote": "Iron Peak changed my life. I lost 40 lbs in 6 months and feel stronger than ever.",
+      "rating": 5
+    },
+    {
+      "name": "Sarah T.",
+      "quote": "The trainers here actually care about your progress. Best gym I've ever been to.",
+      "rating": 5
+    },
+    {
+      "name": "David R.",
+      "quote": "Group classes are incredible. The energy in the room keeps me coming back every day.",
+      "rating": 4
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need experience to join?",
+      "answer": "Not at all! We welcome all fitness levels. Our trainers will help you get started safely."
+    },
+    {
+      "question": "Is there a contract or cancellation fee?",
+      "answer": "No long-term contracts. You can cancel your membership anytime with 30 days notice."
+    },
+    {
+      "question": "Do you offer free trials?",
+      "answer": "Yes! We offer a free 3-day trial pass so you can experience everything we have to offer."
+    },
+    {
+      "question": "What should I bring to my first visit?",
+      "answer": "Just comfortable workout clothes and sneakers. We provide towels, lockers, and water stations."
+    }
+  ],
+  "images": [
+    { "url": "/images/gym-hero.jpg", "alt": "Iron Peak Fitness main gym floor" },
+    { "url": "/images/gym-weights.jpg", "alt": "Free weights area" },
+    { "url": "/images/gym-class.jpg", "alt": "Group fitness class in session" },
+    { "url": "/images/gym-cardio.jpg", "alt": "Cardio equipment zone" }
+  ],
+  "modules": {
+    "hero": true,
+    "services": true,
+    "pricing": true,
+    "reviews": true,
+    "faq": true,
+    "gallery": true,
+    "contact": true,
+    "booking": true
+  }
+}
